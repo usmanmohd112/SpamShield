@@ -1,0 +1,42 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Local credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials/
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Temporary and operating-system files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Personal email and SMS exports
+*.eml
+*.mbox
+*.xml
+*.csv
+*.txt
+*.tsv
+
+# Approved project data and aggregate evaluation outputs
+!requirements.txt
+!data/sms.tsv
+!results/metrics.csv
+!results/robustness.csv
